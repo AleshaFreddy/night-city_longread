@@ -66,3 +66,10 @@ h3{font-size:clamp(1.25rem,2.4vw,1.75rem);margin:1.1em 0 .45em}
 .footer .wrap{text-align:center}
 .footer p{margin-inline:auto}
 @media(max-width:850px){.sources > .wrap{padding-left:0}}
+
+/* Illustration containers for the six planned visuals. */
+.image-figure[data-asset]{width:100%;margin:38px 0}
+.image-figure[data-asset] img{display:block;width:100%;height:auto;object-fit:contain;background:var(--surface)}
+.image-figure[data-asset="district-map"] .visual-slot{aspect-ratio:4/3}
+.inline-source{font-size:.82em;white-space:normal}
+@media(max-width:560px){.image-figure[data-asset]{margin:26px 0}}
